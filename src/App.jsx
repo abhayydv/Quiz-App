@@ -5,7 +5,7 @@ import Footer from "./Components/Footer";
 import Home from "./Components/Home";
 import Login from "./Components/Login";
 import Signup from "./Components/Signup";
-import Dashboard from "./Components/DashBoard";
+import Dashboard from "./Components/Dashboard";
 import Quiz from "./Components/Quiz";
 
 const App = () => {
